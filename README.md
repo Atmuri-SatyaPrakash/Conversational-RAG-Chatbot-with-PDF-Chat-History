@@ -130,7 +130,7 @@ Answer
 ---
 ## 📸 Demo
 
-**🚀 Streamlit App:** *Coming Soon*
+**🚀 Streamlit App:** https://conversational-rag-chatbot-with-pdf-chat-history-8tsthqzntcslf.streamlit.app/
 
 ### 🏠 Home Page
 

@@ -128,22 +128,21 @@ Answer
 ```
 
 ---
-
 ## 📸 Demo
 
-Streamlit App Link: 
+**🚀 Streamlit App:** *Coming Soon*
 
-Example
+### 🏠 Home Page
 
-```
-1-RAG.png
-```
-```
-2-RAG.png
-```
-```
-3-RAG.png
-```
+![Home Page](1-RAG.png)
+
+### 📄 Upload PDF
+
+![Upload PDF](2-RAG.png)
+
+### 💬 Chat Response
+
+![Chat Response](3-RAG.png)
 
 ---
 
@@ -161,7 +160,5 @@ Example
 ## 👨‍💻 Author
 
 **Atmuri Satya Prakash**
-
-Final Year B.Tech CSE Student | Generative AI Enthusiast
 
 GitHub: https://github.com/Atmuri-SatyaPrakash
